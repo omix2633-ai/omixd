@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b16">
+<title>Omix | گوگل ایرانی</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--b:#2f7bff;--tx:#eef3ff;--mu:#9fb0cf;--gl:rgba(255,255,255,.07);--gb:rgba(255,255,255,.15)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:#070b16;color:var(--tx);line-height:1.8;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(520px 420px at 88% 6%,rgba(47,123,255,.5),transparent),radial-gradient(460px 460px at 0% 55%,rgba(150,70,255,.38),transparent),radial-gradient(520px 320px at 75% 100%,rgba(0,200,200,.25),transparent)}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}
+.g{background:var(--gl);backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);border:1px solid var(--gb);border-radius:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 8px 30px rgba(0,0,0,.25)}
+.top{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:8px;padding:10px 14px;padding-top:max(10px,env(safe-area-inset-top))}
+.ib{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer;border:1px solid var(--gb);background:var(--gl);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);font-size:18px}
+.top .t{flex:1;font-weight:800;font-size:18px;padding:0 6px}
+.av{background:#d9480f;font-weight:800}
+section{max-width:960px;margin:auto;padding:8px 16px 120px}
+section[hidden]{display:none}
+h2{font-size:26px}.sub{color:var(--mu);margin-bottom:18px}h3{font-size:16px}
+.logo{display:block;margin:12px auto 0;width:92px;height:92px;animation:sp 1.5s cubic-bezier(.2,.8,.2,1)}
+@keyframes sp{from{transform:rotate(-220deg) scale(.4);opacity:0}}
+@media(prefers-reduced-motion:reduce){.logo{animation:none}}
+.wm{text-align:center;font-size:56px;font-weight:800;letter-spacing:1px;line-height:1.3}
+.tag{text-align:center;color:var(--mu);margin-bottom:14px}
+.sw{position:relative;max-width:620px;margin:0 auto}
+.sb{display:flex;align-items:center;gap:10px;padding:6px 18px;border-radius:32px;height:58px}
+.sb input{flex:1;background:none;border:0;outline:0;font-size:16px;min-width:0}
+.sb svg{width:22px;height:22px;cursor:pointer;stroke:var(--tx);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#sug{position:absolute;inset:64px 0 auto;z-index:5;overflow:hidden;background:rgba(14,20,38,.92)}
+#sug a{display:block;padding:10px 20px;cursor:pointer}#sug a:hover{background:var(--gl)}#sug small{color:var(--mu);margin-right:8px}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:16px 2px;scrollbar-width:none}
+.chip{display:flex;align-items:center;gap:8px;padding:10px 18px;border-radius:30px;white-space:nowrap;cursor:pointer;font-size:14px}
+.chip:hover,.chip.on{border-color:var(--b);background:rgba(47,123,255,.25)}
+.stats{display:flex;justify-content:space-around;text-align:center;padding:14px;margin:6px 0 16px}
+.stats b{font-size:22px;display:block}.stats small{color:var(--mu)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 20px;border-radius:26px;border:1px solid var(--gb);background:var(--gl);cursor:pointer;font-size:14px;backdrop-filter:blur(14px)}
+.btn:hover{border-color:var(--b)}.pri{background:var(--b);border-color:var(--b);color:#fff}
+.myket{display:inline-flex;align-items:center;gap:12px;background:#000;border:1px solid #333;color:#fff;padding:8px 20px;border-radius:14px;line-height:1.3}
+.myket i{width:38px;height:38px;border-radius:50%;background:#0a8cff;display:grid;place-items:center;font:800 22px sans-serif}
+.myket small{display:block;font-size:12px;opacity:.8}.myket b{font-size:20px}
+.c{text-align:center;margin:14px 0}
+.h{display:flex;justify-content:space-between;align-items:center;margin:22px 0 10px}.h b{font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.card{padding:16px;cursor:pointer;transition:transform .15s,border-color .15s}
+.card:hover{border-color:var(--b);transform:translateY(-2px)}
+.card .ic{font-size:30px}.card p{font-size:13px;color:var(--mu)}
+.pill{font-size:11px;background:var(--b);border-radius:10px;padding:0 8px;margin-right:6px}
+.feed{display:grid;gap:16px}
+.news{overflow:hidden}
+.news .im{height:130px;display:grid;place-items:center;font-size:54px}
+.news .bd{padding:14px 16px}
+.news .ft{display:flex;justify-content:space-between;align-items:center;color:var(--mu);font-size:13px;margin-top:8px}
+.news .tx{display:none;color:var(--mu);margin-top:6px}.news.o .tx{display:block}
+.lk{cursor:pointer;border:0;background:none;font-size:18px}
+input.f,select.f,textarea.f{width:100%;padding:11px 16px;border:1px solid var(--gb);border-radius:16px;background:rgba(255,255,255,.06);margin:5px 0;outline:0}
+select.f option{color:#000}
+textarea.f{min-height:96px;resize:vertical}
+.box{padding:18px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.xo{display:grid;grid-template-columns:repeat(3,72px);gap:6px;margin:12px 0}
+.xo button{height:72px;font-size:32px;font-weight:800;border-radius:16px;border:1px solid var(--gb);background:var(--gl);cursor:pointer}
+.item{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;border-bottom:1px solid var(--gb);padding:10px 0}
+.st{font-size:12px;border-radius:10px;padding:1px 10px;background:#f5a623;color:#000;white-space:nowrap}.st.ok{background:#12a150;color:#fff}
+.faq{padding:14px 18px;margin-bottom:10px;cursor:pointer}.faq p{display:none;color:var(--mu);margin-top:6px}.faq.o p{display:block}
+.step{display:flex;gap:12px;align-items:center;padding:12px 16px;margin-bottom:10px}
+.step i{width:34px;height:34px;border-radius:50%;background:var(--b);display:grid;place-items:center;font-style:normal;font-weight:800;flex:none}
+.med{text-align:center;padding:14px}.med.lock{opacity:.35;filter:grayscale(1)}.med .ic{font-size:34px}
+.bar{height:10px;border-radius:6px;background:var(--gl);overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2f7bff,#a855f7)}
+.prof{text-align:center;padding:22px}
+.prof .ring{width:96px;height:96px;border-radius:50%;background:#000;border:2px solid var(--gb);display:grid;place-items:center;margin:0 auto 8px}
+.prof .ring svg{width:66px;height:66px}
+#nav{position:fixed;z-index:6;bottom:max(12px,env(safe-area-inset-bottom));left:12px;right:12px;max-width:520px;margin:auto;display:flex;justify-content:space-between;padding:8px;border-radius:34px}
+#nav a{flex:1;height:50px;border-radius:26px;display:grid;place-items:center;cursor:pointer}
+#nav a.on{background:rgba(255,255,255,.17)}
+#nav svg{width:26px;height:26px;stroke:var(--tx);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.75}#nav a.on svg{opacity:1}
+#dr{position:fixed;inset:0;z-index:9;background:rgba(0,0,0,.5);display:flex;justify-content:flex-start}
+#dr[hidden],#md[hidden]{display:none}
+#dp{width:280px;max-width:84%;height:100%;padding:20px 14px;border-radius:0 0 0 28px;background:rgba(14,20,38,.85);overflow:auto}
+#dp a{display:flex;gap:12px;padding:12px 14px;border-radius:16px;cursor:pointer}#dp a:hover{background:var(--gl)}
+#md{position:fixed;inset:0;background:rgba(0,0,0,.55);display:grid;place-items:center;z-index:10;padding:14px}
+#mc{width:100%;max-width:420px;max-height:88vh;overflow:auto;padding:22px;background:rgba(18,26,48,.92);position:relative}
+#mc .x{position:absolute;left:14px;top:8px;border:0;background:none;font-size:26px;cursor:pointer}
+.tabs{display:flex;gap:6px;margin-bottom:10px}.tabs .btn{flex:1}
+#ts2{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;padding:10px 20px;border-radius:30px;background:rgba(18,26,48,.95)}
+#ts2[hidden]{display:none}
+footer{text-align:center;color:var(--mu);font-size:13px;margin-top:28px}
+@media(max-width:600px){.wm{font-size:44px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="ib" onclick="$('#dr').hidden=false">☰</div><div class="t" id="ttl"></div><div class="ib" onclick="toast('🔔 خبر تازه: ابزارها و بازی‌های جدید اضافه شد!')">🔔</div><div class="ib av" id="av" onclick="auth()">؟</div></div>
+
+<section id="home">
+  <svg class="lg logo" viewBox="-60 -60 120 120"></svg>
+  <div class="wm">Omix</div><div class="tag">گوگل ایرانی · خدمات، ابزار، بازی و برنامه‌سازی</div>
+  <div class="sw"><div class="g sb"><svg viewBox="0 0 24 24" onclick="doSearch()"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" placeholder="جستجو در Omix" autocomplete="off"><svg viewBox="0 0 24 24" onclick="voice()"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><svg viewBox="0 0 24 24" onclick="lucky()"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg></div><div id="sug" class="g" hidden></div></div>
+  <div class="chips" id="chips"></div>
+  <div class="g stats"><div><b>۴۷.۶ هزار</b><small>بازدید کل</small></div><div><b id="fc">۱۴۸</b><small>دنبال‌کننده</small></div><div><b>+۱۸</b><small>سرویس و بازی</small></div></div>
+  <div class="c"><a class="myket" href="https://myket.ir/app/com.htmltoapk.omix" target="_blank" rel="noopener" onclick="award('myket')"><i>m</i><span><small>دریافت از</small><b>مایکت</b></span></a></div>
+  <div class="h"><b>برای شما</b><a class="btn" onclick="go('blog')">همه مقاله‌ها</a></div><div class="feed" id="hf"></div>
+  <div class="h"><b>قابلیت‌های Omix</b></div><div class="grid ft"></div>
+  <div class="h"><b>سرویس‌های محبوب</b><a class="btn" onclick="go('services')">همه خدمات</a></div><div class="grid" id="hs"></div>
+  <footer>© Omix — همه حقوق محفوظ است</footer>
+</section>
+
+<section id="services" hidden><h2>خدمات Omix</h2><p class="sub">ابزارهای آنلاین رایگان و خدمات برنامه‌سازی بدون کدنویسی</p><div class="chips" id="cf"></div><div class="grid" id="sv"></div></section>
+
+<section id="games" hidden><h2>بازی‌ها</h2><p class="sub">بازی کن، برنده شو و مدال بگیر</p>
+<div class="two">
+<div class="g box"><h3>⭕ دوز (شما X)</h3><div class="xo" id="xo"></div><b id="xs"></b> <button class="btn" onclick="xoReset()">بازی تازه</button></div>
+<div class="g box"><h3>🔢 حدس عدد (۱ تا ۱۰۰)</h3><input class="f" type="number" id="gi" placeholder="عددت را بنویس"><button class="btn pri" onclick="guess()">حدس بزن</button> <button class="btn" onclick="gReset()">شروع دوباره</button><p id="gs" style="margin-top:8px"></p></div>
+<div class="g box"><h3>✂️ سنگ، کاغذ، قیچی</h3><div style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0"><button class="btn" onclick="rps(0)">🪨 سنگ</button><button class="btn" onclick="rps(1)">📄 کاغذ</button><button class="btn" onclick="rps(2)">✂️ قیچی</button></div><p id="rs">یکی را انتخاب کن.</p><small id="rsc" style="color:var(--mu)">امتیاز: شما ۰ | Omix ۰</small></div>
+<div class="g box"><h3>⚡ تست سرعت واکنش</h3><div id="rb" class="g" style="height:110px;display:grid;place-items:center;margin:10px 0;cursor:pointer;user-select:none" onclick="react()">برای شروع بزن</div><small id="rr" style="color:var(--mu)">رکورد: —</small></div>
+<div class="g box"><h3>🧠 حافظه (جفت‌یابی)</h3><div id="mm" style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0"></div><small id="ms" style="color:var(--mu)"></small> <button class="btn" onclick="memReset()">شروع دوباره</button></div>
+</div></section>
+
+<section id="blog" hidden><h2>وبلاگ</h2><p class="sub">آموزش‌ها و خبرهای Omix</p><div class="feed" id="bl"></div></section>
+
+<section id="notes" hidden><h2>یادداشت‌گر</h2><p class="sub">یادداشت‌ها فقط روی همین دستگاه ذخیره می‌شوند.</p><div class="g box" style="margin-bottom:14px"><textarea class="f" id="nt" placeholder="یادداشت تازه…"></textarea><button class="btn pri" onclick="addNote()">ذخیره یادداشت</button></div><div id="nl"></div></section>
+
+<section id="tickets" hidden><h2>پشتیبانی و تیکت</h2><p class="sub">مشکل یا پیشنهادت را ثبت کن؛ پاسخ را همین‌جا می‌بینی.</p>
+<div class="two"><div class="g box"><select class="f" id="td"><option>مشکل فنی</option><option>مالی و پرداخت</option><option>پیشنهاد</option><option>سایر</option></select><input class="f" id="ts" placeholder="موضوع"><textarea class="f" id="tm" placeholder="توضیح کامل مشکل"></textarea><button class="btn pri" onclick="addTicket()">ارسال تیکت</button></div>
+<div class="g box"><h3>تیکت‌های من</h3><div id="tl"></div></div></div></section>
+
+<section id="guides" hidden><h2>راهنما</h2><p class="sub">شروع سریع و پرسش‌های پرتکرار</p><div id="gd"></div><div class="h"><b>پرسش‌های پرتکرار</b></div><div id="fq"></div></section>
+
+<section id="rewards" hidden><h2>جوایز و مدال‌ها</h2><p class="sub">با استفاده از Omix امتیاز و مدال بگیر</p>
+<div class="g box"><b style="font-size:22px">⭐ <span id="pt">0</span> امتیاز</b> · سطح <b id="lv">1</b><div class="bar"><i id="pb"></i></div><button class="btn pri" onclick="daily()">🎁 جایزه روزانه</button></div>
+<div class="h"><b>مدال‌ها</b></div><div class="grid" id="md2"></div></section>
+
+<section id="about" hidden>
+<div class="g prof"><div class="ring"><svg class="lg" viewBox="-60 -60 120 120"></svg></div><h2>Omix ✔</h2><div class="sub" style="margin:0">گوگل ایرانی</div>
+<div class="stats" style="margin:8px 0"><div><b id="fc2">۱۴۸</b><small>دنبال‌کننده</small></div><div><b>۴۷.۶ هزار</b><small>بازدید</small></div></div>
+<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button class="btn pri" id="fb" onclick="follow()">+ دنبال کردن</button><button class="btn" onclick="go('tickets')">🎫 پشتیبانی</button><button class="btn" onclick="go('rewards')">🏆 جوایز</button></div></div>
+<div class="g box" style="margin-top:14px"><h3>معرفی</h3><p style="color:var(--mu)">Omix HTML برنامه‌ای است که با آن بدون کدنویسی اپلیکیشن اندروید (APK) می‌سازی، پروژه‌هایت را مدیریت و بازیابی می‌کنی، کدها را اجرا می‌کنی و با دستیار هوشمند Omini در چند ثانیه برنامه و لوگو تحویل می‌گیری. این سایت رسمی Omix است با ابزار، بازی، وبلاگ، یادداشت‌گر و پشتیبانی.</p></div>
+<div class="h"><b>قابلیت‌ها</b></div><div class="grid ft"></div>
+<div class="c"><a class="myket" href="https://myket.ir/app/com.htmltoapk.omix" target="_blank" rel="noopener" onclick="award('myket')"><i>m</i><span><small>دریافت از</small><b>مایکت</b></span></a></div></section>
+
+<div id="nav" class="g"></div>
+<div id="dr" hidden onclick="if(event.target==this)this.hidden=true"><div id="dp" class="g"></div></div>
+<div id="md" hidden onclick="if(event.target==this)closeM()"><div id="mc" class="g"></div></div>
+<div id="ts2" class="g" hidden></div>
+
+<script>
+const $=s=>document.querySelector(s),MK='https://myket.ir/app/com.htmltoapk.omix';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ld=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const fa=n=>Number(n).toLocaleString('fa-IR');
+document.querySelectorAll('.lg').forEach(s=>{let h='<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4da3ff"/><stop offset="1" stop-color="#0a5cff"/></linearGradient></defs>';for(let i=0;i<8;i++)h+=`<path fill="url(#gr)" d="M0 0C-6-22 4-48 26-50C40-50 38-30 28-18C20-8 8-2 0 0Z" transform="rotate(${i*45})"/>`;s.innerHTML=h});
+let tt;function toast(m){const t=$('#ts2');t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2600)}
+
+/* navigation */
+const P=[['home','خانه','🏠'],['services','خدمات','🧩'],['games','بازی‌ها','🎮'],['blog','وبلاگ','📰'],['notes','یادداشت‌گر','📝'],['tickets','تیکت و پشتیبانی','🎫'],['guides','راهنما','📘'],['rewards','جوایز','🏆'],['about','درباره Omix','ℹ️']];
+const IC={home:'<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',services:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',games:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5"/><circle cx="16" cy="11.5" r="1"/><circle cx="18.5" cy="14" r="1"/>',blog:'<path d="M5 3h11l3 3v15H5z"/><path d="M8 9h8M8 13h8M8 17h5"/>',about:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>'};
+$('#nav').innerHTML=['home','services','games','blog','about'].map(k=>`<a data-v="${k}" onclick="go('${k}')"><svg viewBox="0 0 24 24">${IC[k]}</svg></a>`).join('');
+$('#dp').innerHTML='<h3 style="padding:6px 14px 12px">منوی Omix</h3>'+P.map(p=>`<a onclick="$('#dr').hidden=true;go('${p[0]}')"><span>${p[2]}</span>${p[1]}</a>`).join('')+`<a href="${MK}" target="_blank" rel="noopener" onclick="award('myket')"><span>📲</span>دریافت از مایکت</a>`;
+function go(v){document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==v);document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
+  $('#ttl').textContent=v=='home'?'':P.find(p=>p[0]==v)[1];scrollTo(0,0);$('#sug').hidden=true;
+  if(v=='tickets'){if(!user())return auth();renderT()}if(v=='notes')renderN();if(v=='rewards')renderR()}
+function openM(h){$('#mc').innerHTML='<button class="x" onclick="closeM()">×</button>'+h;$('#md').hidden=false}
+function closeM(){$('#md').hidden=true;clearInterval(tiv)}
+
+/* rewards */
+const M={signup:['👤','عضو Omix','ثبت‌نام در سایت',25],tool:['🛠️','ابزارباز','استفاده از یک ابزار',10],win:['🏆','برنده','بردن یک بازی',20],note:['📝','یادداشت‌نویس','ثبت یک یادداشت',10],ticket:['🎫','پیگیر','ثبت یک تیکت',15],read:['📖','خواننده','باز کردن یک مقاله',5],daily:['🎁','وفادار','گرفتن جایزه روزانه',10],follow:['⭐','دنبال‌کننده','دنبال کردن Omix',15],myket:['📲','نصب‌کننده','رفتن به مایکت',15],lucky:['🍀','خوش‌شانس','استفاده از «شانس من»',5],speed:['⚡','سریع','رکورد واکنش زیر ۴۰۰ میلی‌ثانیه',20],mem:['🧠','تیزهوش','حل بازی حافظه',20]};
+function award(k){const m=ld('om',[]);if(m.includes(k))return;m.push(k);sv('om',m);sv('op',ld('op',0)+M[k][3]);toast(`🎉 مدال «${M[k][1]}» · +${fa(M[k][3])} امتیاز`)}
+function renderR(){const p=ld('op',0),m=ld('om',[]);$('#pt').textContent=fa(p);$('#lv').textContent=fa(1+Math.floor(p/50));$('#pb').style.width=(p%50)*2+'%';
+  $('#md2').innerHTML=Object.keys(M).map(k=>`<div class="g med ${m.includes(k)?'':'lock'}"><div class="ic">${M[k][0]}</div><b>${M[k][1]}</b><p style="font-size:12px;color:var(--mu)">${M[k][2]}</p><small>+${fa(M[k][3])}</small></div>`).join('')}
+function daily(){const d=new Date().toDateString();if(ld('od','')==d)return toast('جایزه امروز را گرفته‌ای؛ فردا برگرد 🌙');sv('od',d);const v=5+Math.floor(Math.random()*26);sv('op',ld('op',0)+v);award('daily');toast('🎁 '+fa(v)+' امتیاز گرفتی!');renderR()}
+
+/* services */
+const S=[['📝','شمارنده کلمات','تعداد کلمه و حرف متن','متن','wc'],['🔡','ابزار متن','بزرگ، معکوس و مرتب‌سازی','متن','txt'],['🔐','تولید رمز قوی','رمز تصادفی و امن','ابزار','pw'],['🎲','عدد تصادفی','انتخاب عدد بین دو مقدار','سرگرمی','rnd'],['🪙','سکه و تاس','شیر یا خط، تاس شش‌وجهی','سرگرمی','coin'],['🎨','انتخاب رنگ','کد HEX و RGB','ابزار','col'],['📏','تبدیل واحد','سانتی‌متر، کیلو، دما','ابزار','cv'],['🧮','ماشین‌حساب','محاسبه سریع','ابزار','calc'],['⚖️','شاخص BMI','وزن و قد را وارد کن','ابزار','bmi'],['⏱️','تایمر','شمارش معکوس','ابزار','tmr'],['📅','تاریخ امروز','شمسی و میلادی','ابزار','dt'],['🔐','کدگذاری Base64','رمز و رمزگشایی متن','متن','b64'],
+['✨','Omini','با یک پرامپت برنامه و APK بساز','برنامه‌سازی','x'],['🖌️','لوگوساز Omix','لوگوی حرفه‌ای برای برنامه','برنامه‌سازی','x'],['🧰','۱۰۱ ابزار تازه','ابزار، متن و راهنما','برنامه‌سازی','x'],['📦','تبدیل HTML به APK','پروژه وب را به اپ اندروید تبدیل کن','برنامه‌سازی','x'],['⚡','اجرای کد','کد را اجرا کن و خروجی ببین','برنامه‌سازی','x'],['🔄','بازیابی پروژه‌ها','پروژه‌ها را با چند کلیک برگردان','برنامه‌سازی','x']];
+const card=(i)=>`<div class="g card" onclick="svc(${i})"><div class="ic">${S[i][0]}</div><h3>${S[i][1]}${S[i][4]=='x'?'<span class="pill">اپ</span>':''}</h3><p>${S[i][2]}</p></div>`;
+let cat='همه';function fil(c){cat=c;renderS()}
+function renderS(){$('#cf').innerHTML=['همه','ابزار','متن','سرگرمی','برنامه‌سازی'].map(c=>`<span class="g chip ${c==cat?'on':''}" onclick="fil('${c}')">${c}</span>`).join('');$('#sv').innerHTML=S.map((s,i)=>cat=='همه'||s[3]==cat?card(i):'').join('')}
+renderS();$('#hs').innerHTML=[12,2,7,4,11,16].map(card).join('');
+let tiv;
+const T={wc:`<textarea class="f" id="a" oninput="r.textContent=(a.value.trim()?a.value.trim().split(/\\s+/).length:0)+' کلمه | '+a.value.length+' حرف'" placeholder="متن را بنویس"></textarea><b id="r">۰ کلمه</b>`,
+txt:`<textarea class="f" id="a" placeholder="متن"></textarea><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn" onclick="r.value=a.value.toUpperCase()">بزرگ (EN)</button><button class="btn" onclick="r.value=[...a.value].reverse().join('')">معکوس</button><button class="btn" onclick="r.value=a.value.replace(/\\s+/g,' ').trim()">حذف فاصله اضافه</button></div><textarea class="f" id="r" readonly></textarea>`,
+pw:`<input type="range" id="a" min="8" max="40" value="16" oninput="n.textContent=a.value"> طول: <b id="n">16</b><br><button class="btn pri" onclick="gp()">بساز</button><input class="f" id="r" readonly onclick="this.select()">`,
+rnd:`<input class="f" type="number" id="a" value="1"><input class="f" type="number" id="b" value="100"><button class="btn pri" onclick="r.textContent=Math.floor(Math.random()*(+b.value-+a.value+1))+ +a.value">انتخاب کن</button> <b id="r" style="font-size:30px"></b>`,
+coin:`<button class="btn pri" onclick="r.textContent=Math.random()<.5?'🪙 شیر':'🪙 خط'">پرتاب سکه</button> <button class="btn pri" onclick="r.textContent='🎲 '+(1+Math.floor(Math.random()*6))">تاس</button><p><b id="r" style="font-size:30px"></b></p>`,
+col:`<input type="color" id="a" value="#2f7bff" style="width:100%;height:70px;border:0;background:none" oninput="cr()"><b id="r"></b>`,
+cv:`<input class="f" type="number" id="a" value="1" oninput="cc()"><select class="f" id="b" onchange="cc()"><option value="0">سانتی‌متر ← اینچ</option><option value="1">کیلوگرم ← پوند</option><option value="2">سانتی‌گراد ← فارنهایت</option></select><b id="r"></b>`,
+calc:`<input class="f" id="a" dir="ltr" placeholder="مثلاً (12+8)*3/4"><button class="btn pri" onclick="try{if(!/^[\\d+\\-*/().% ]+$/.test(a.value))throw 0;r.textContent='= '+Function('return '+a.value)()}catch(e){r.textContent='عبارت معتبر نیست'}">محاسبه</button> <b id="r" style="font-size:24px"></b>`,
+bmi:`<input class="f" type="number" id="a" placeholder="وزن (کیلوگرم)"><input class="f" type="number" id="b" placeholder="قد (سانتی‌متر)"><button class="btn pri" onclick="bm()">محاسبه</button> <b id="r"></b>`,
+tmr:`<input class="f" type="number" id="a" value="30"> ثانیه<br><button class="btn pri" onclick="tm2()">شروع</button> <b id="r" style="font-size:34px"></b>`,
+dt:`<p>${new Date().toLocaleDateString('fa-IR',{dateStyle:'full'})}</p><p dir="ltr" style="text-align:right;color:var(--mu)">${new Date().toDateString()}</p>`,
+b64:`<textarea class="f" id="a" placeholder="متن"></textarea><div style="display:flex;gap:6px"><button class="btn pri" onclick="r.value=btoa(unescape(encodeURIComponent(a.value)))">رمز کن</button><button class="btn" onclick="try{r.value=decodeURIComponent(escape(atob(a.value)))}catch(e){r.value='ورودی معتبر نیست'}">رمزگشایی</button></div><textarea class="f" id="r" readonly></textarea>`};
+function svc(i){const s=S[i];if(s[4]=='x')return openM(`<h3>${s[0]} ${s[1]}</h3><p style="margin:10px 0;color:var(--mu)">${s[2]}. این سرویس داخل برنامه Omix HTML در دسترس است.</p><a class="btn pri" href="${MK}" target="_blank" rel="noopener" onclick="award('myket')">دریافت از مایکت</a>`);
+  openM(`<h3 style="margin-bottom:8px">${s[0]} ${s[1]}</h3>`+T[s[4]]);award('tool');if(s[4]=='col')cr();if(s[4]=='cv')cc()}
+function gp(){const c='abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789!@#$%&*';r.value=[...crypto.getRandomValues(new Uint32Array(+a.value))].map(x=>c[x%c.length]).join('')}
+function cr(){const h=a.value;r.textContent=h+' | rgb('+[1,3,5].map(i=>parseInt(h.substr(i,2),16))+')'}
+function cc(){const v=+a.value;r.textContent=[(v/2.54).toFixed(2)+' اینچ',(v*2.2046).toFixed(2)+' پوند',(v*9/5+32).toFixed(1)+' °F'][b.value]}
+function bm(){const k=+a.value,h=+b.value/100;if(!k||!h)return;const v=k/(h*h);r.textContent=v.toFixed(1)+' — '+(v<18.5?'کم‌وزن':v<25?'نرمال':v<30?'اضافه‌وزن':'چاقی')}
+function tm2(){clearInterval(tiv);let t=+a.value;r.textContent=t;tiv=setInterval(()=>{t--;r.textContent=t;if(t<=0){clearInterval(tiv);r.textContent='⏰ تمام شد!'}},1000)}
+
+/* content */
+const B=[['🔧','چطور HTML را به APK تبدیل کنیم؟','برای تبدیل، پروژه را در Omix HTML باز کن، آیکون و نام برنامه را تعیین کن و گزینه خروجی APK را بزن. چند ثانیه بعد فایل نصب آماده است.','linear-gradient(135deg,#1d4ed8,#7c3aed)'],
+['💡','۵ نکته برای ساخت برنامه بدون کدنویسی','از قالب آماده شروع کن، طراحی را ساده نگه دار، روی موبایل تست کن، از Omini برای ایده کمک بگیر و از پروژه‌ات نسخه پشتیبان بگیر.','linear-gradient(135deg,#0891b2,#2563eb)'],
+['✨','آشنایی با دستیار Omini','Omini دستیار هوشمند Omix است. توضیح بده چه برنامه‌ای می‌خواهی تا ساختار و ظاهر اولیه‌اش را بسازد و بتوانی APK بگیری.','linear-gradient(135deg,#c026d3,#4f46e5)'],
+['🔄','چرا پروژه‌هایت را بازیابی کنی؟','با بخش بازیابی پروژه‌ها می‌توانی نسخه‌های قبلی را در چند کلیک برگردانی و نگران پاک شدن اشتباهی نباشی.','linear-gradient(135deg,#059669,#0891b2)'],
+['🖌️','ساخت لوگو برای اپلیکیشن','لوگوساز Omix با چند انتخاب ساده یک آیکون حرفه‌ای می‌سازد که برای فروشگاه‌های برنامه مناسب است.','linear-gradient(135deg,#ea580c,#db2777)'],
+['🔐','امنیت رمزها در ۲ دقیقه','رمز طولانی و تصادفی بساز، آن را تکرار نکن و برای هر سرویس رمز جدا بگذار. ابزار تولید رمز Omix کمکت می‌کند.','linear-gradient(135deg,#334155,#1d4ed8)']];
+const likes=ld('ol',{});
+const news=(i)=>{const b=B[i];return `<div class="g news" id="n${i}"><div class="im" style="background:${b[3]}" onclick="rd(${i})">${b[0]}</div><div class="bd" onclick="rd(${i})"><h3>${b[1]}</h3><div class="tx">${b[2]}</div></div><div class="bd" style="padding-top:0"><div class="ft"><span>Omix.com · ${fa(i+1)} روز پیش</span><span><button class="lk" onclick="lkp(${i},this)">${likes[i]?'❤️':'🤍'}</button> <button class="lk" onclick="navigator.share?navigator.share({title:B[${i}][1],url:location.href}):toast('لینک کپی شد');navigator.clipboard&&navigator.clipboard.writeText(location.href)">🔗</button></span></div></div></div>`};
+$('#bl').innerHTML=B.map((_,i)=>news(i)).join('');$('#hf').innerHTML=[0,1,2].map(i=>news(i).replace(`id="n${i}"`,'')).join('');
+function rd(i){document.querySelectorAll('.news').forEach(n=>{if(n.id=='n'+i||!n.id)n.classList.toggle('o')});award('read')}
+function lkp(i,b){likes[i]=!likes[i];sv('ol',likes);document.querySelectorAll('.lk').forEach(x=>{if(x.getAttribute('onclick')?.startsWith('lkp('+i+','))x.textContent=likes[i]?'❤️':'🤍'})}
+const F=[['🧩','ساخت بدون کد','کد HTML را به بلوک و ویرایشگر ساده تبدیل کن'],['📦','خروجی APK','با چند کلیک برنامه نصب‌شدنی بساز'],['✨','دستیار Omini','با یک پرامپت برنامه و لوگو تحویل بگیر'],['🔄','بازیابی پروژه','نسخه‌های قبلی را برگردان'],['⚡','اجرای زنده کد','خروجی را همان لحظه ببین'],['🖌️','لوگوساز','آیکون حرفه‌ای برای اپلیکیشن'],['🧰','۱۰۱ ابزار','قالب، متن و راهنمای آماده'],['🛟','پشتیبانی تیکتی','پاسخ‌گویی سریع به مشکلات']];
+document.querySelectorAll('.ft').forEach(e=>e.innerHTML=F.map(f=>`<div class="g card" style="cursor:default"><div class="ic">${f[0]}</div><h3>${f[1]}</h3><p>${f[2]}</p></div>`).join(''));
+$('#gd').innerHTML=['برنامه Omix HTML را از مایکت دریافت و نصب کن.','یک پروژه جدید بساز یا کدت را وارد کن.','با Omini یا بلوک‌ها صفحه‌ها را کامل کن.','لوگو را بساز و خروجی APK بگیر.'].map((s,i)=>`<div class="g step"><i>${fa(i+1)}</i><span>${s}</span></div>`).join('');
+const Q=[['آیا Omix رایگان است؟','ابزارهای آنلاین این سایت رایگان‌اند. برای قابلیت‌های برنامه به صفحه Omix در مایکت سر بزن.'],['خروجی APK چطور گرفته می‌شود؟','پروژه را کامل کن، آیکون و نام را بده و گزینه خروجی APK را بزن.'],['اگر پروژه‌ام پاک شد چه کنم؟','از بخش «بازیابی پروژه‌ها» در برنامه استفاده کن.'],['یادداشت‌هایم کجا ذخیره می‌شوند؟','روی همین دستگاه و مرورگر. با پاک کردن داده‌های مرورگر حذف می‌شوند.'],['چطور مدال بگیرم؟','ابزارها را امتحان کن، بازی کن، تیکت بفرست و جایزه روزانه را بگیر.'],['چطور با پشتیبانی تماس بگیرم؟','از بخش تیکت یک درخواست ثبت کن؛ پاسخ همان‌جا نمایش داده می‌شود.'],['آیا دسترسی آفلاین دارد؟','بیشتر ابزارهای این صفحه بدون اینترنت هم کار می‌کنند.'],['Omini چیست؟','دستیار هوشمند Omix برای ساخت برنامه و لوگو با پرامپت.']];
+$('#fq').innerHTML=Q.map(q=>`<div class="g faq" onclick="this.classList.toggle('o')"><b>${q[0]}</b><p>${q[1]}</p></div>`).join('');
+
+/* search */
+const G=['دوز','حدس عدد','سنگ کاغذ قیچی','تست سرعت واکنش','حافظه'];
+const IDX=[...S.map((s,i)=>[s[1]+' '+s[2],'خدمت',()=>{go('services');svc(i)}]),...G.map(g=>[g,'بازی',()=>go('games')]),...B.map((b,i)=>[b[1],'وبلاگ',()=>{go('blog');rd(i)}]),...Q.map(q=>[q[0],'راهنما',()=>go('guides')]),...P.slice(1).map(p=>[p[1],'صفحه',()=>go(p[0])])];
+const find=q=>q?IDX.filter(x=>x[0].includes(q)):[];
+$('#q').oninput=e=>{const f=find(e.target.value.trim()).slice(0,6);$('#sug').hidden=!f.length;$('#sug').innerHTML=f.map(x=>`<a data-i="${IDX.indexOf(x)}">${esc(x[0].split(' ').slice(0,4).join(' '))}<small>${x[1]}</small></a>`).join('')};
+$('#sug').onclick=e=>{const a=e.target.closest('a');if(a)IDX[+a.dataset.i][2]()};
+$('#q').onkeydown=e=>{if(e.key=='Enter')doSearch()};
+function doSearch(){const f=find($('#q').value.trim());f.length?f[0][2]():openM('<h3>نتیجه‌ای پیدا نشد</h3><p style="margin-top:8px;color:var(--mu)">عبارت دیگری مثل «رمز»، «بازی» یا «APK» را امتحان کن.</p>')}
+function lucky(){award('lucky');IDX[Math.floor(Math.random()*IDX.length)][2]()}
+function voice(){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R)return toast('مرورگرت جستجوی صوتی ندارد');const r=new R();r.lang='fa-IR';r.onresult=e=>{$('#q').value=e.results[0][0].transcript;doSearch()};r.start();toast('🎙️ بگو چه می‌خواهی…')}
+$('#chips').innerHTML=[['🧩','خدمات','services'],['🎮','بازی‌ها','games'],['🎫','تیکت','tickets'],['📝','یادداشت','notes'],['📘','راهنما','guides'],['🏆','جوایز','rewards']].map(c=>`<span class="g chip" onclick="go('${c[2]}')">${c[0]} ${c[1]}</span>`).join('');
+
+/* auth */
+const user=()=>ld('ou',null);
+function paint(){const u=user();$('#av').textContent=u?u.name[0]:'؟'}
+function auth(){const u=user();if(u)return openM(`<h3>👤 ${esc(u.name)}</h3><p style="color:var(--mu);margin:6px 0 14px">${esc(u.e)}</p><button class="btn" onclick="sv('ou',null);paint();closeM();go('home')">خروج از حساب</button>`);
+  openM(`<div class="tabs"><button class="btn pri" id="t1" onclick="tab(0)">ورود</button><button class="btn" id="t2" onclick="tab(1)">ثبت‌نام</button></div><div id="nm" hidden><input class="f" id="un" placeholder="نام"></div><input class="f" id="ue" type="email" placeholder="ایمیل"><input class="f" id="up" type="password" placeholder="رمز عبور (حداقل ۶ حرف)"><p id="ae" style="color:#ff7b7b;font-size:13px"></p><button class="btn pri" style="width:100%" onclick="sub()">ادامه</button>`);window.reg=0}
+function tab(r){window.reg=r;$('#nm').hidden=!r;$('#t1').className='btn'+(r?'':' pri');$('#t2').className='btn'+(r?' pri':'')}
+function sub(){const e=$('#ue').value.trim(),p=$('#up').value,U=ld('ous',[]);
+  if(!/\S+@\S+\.\S+/.test(e)||p.length<6)return $('#ae').textContent='ایمیل معتبر و رمز حداقل ۶ حرفی وارد کن.';
+  if(reg){const n=$('#un').value.trim();if(!n)return $('#ae').textContent='نام را وارد کن.';if(U.some(x=>x.e==e))return $('#ae').textContent='این ایمیل قبلاً ثبت شده؛ وارد شو.';U.push({n,e,p:btoa(p)});sv('ous',U);sv('ou',{name:n,e});award('signup')}
+  else{const f=U.find(x=>x.e==e&&x.p==btoa(p));if(!f)return $('#ae').textContent='ایمیل یا رمز اشتباه است یا ثبت‌نام نکرده‌ای.';sv('ou',{name:f.n,e})}
+  closeM();paint();toast('خوش آمدی 👋')}
+paint();
+function follow(){const f=ld('of',false);sv('of',!f);fb();if(!f)award('follow')}
+function fb(){const f=ld('of',false);$('#fb').textContent=f?'✓ دنبال می‌کنی':'+ دنبال کردن';$('#fc').textContent=$('#fc2').textContent=fa(148+(f?1:0))}fb();
+
+/* notes & tickets */
+function renderN(){const N=ld('on',[]);$('#nl').innerHTML=N.length?N.map((n,i)=>`<div class="g box item" style="margin-bottom:10px"><span style="white-space:pre-wrap">${esc(n)}</span><button class="btn" onclick="delN(${i})">حذف</button></div>`).join(''):'<p class="sub">هنوز یادداشتی نداری. اولین را بنویس.</p>'}
+function addNote(){const v=$('#nt').value.trim();if(!v)return;const N=ld('on',[]);N.unshift(v);sv('on',N);$('#nt').value='';award('note');renderN()}
+function delN(i){const N=ld('on',[]);N.splice(i,1);sv('on',N);renderN()}
+function renderT(){const T2=ld('ot',[]).filter(t=>t.e==user().e);
+  $('#tl').innerHTML=T2.length?T2.map(t=>{const d=Date.now()-t.t>4000;return `<div class="item"><div><b>${esc(t.s)}</b> <small>#${t.id} · ${esc(t.d)}</small><div style="color:var(--mu);font-size:13px">${esc(t.m)}</div>${d?'<div style="font-size:13px;margin-top:4px">💬 پشتیبانی: درخواستت دریافت شد و در حال بررسی است.</div>':''}</div><span class="st ${d?'ok':''}">${d?'پاسخ داده شد':'در انتظار'}</span></div>`}).join(''):'<p class="sub">تیکتی ثبت نکرده‌ای.</p>';
+  if(T2.some(t=>Date.now()-t.t<=4000))setTimeout(()=>{if(!$('#tickets').hidden)renderT()},4200)}
+function addTicket(){const s=$('#ts').value.trim(),m=$('#tm').value.trim();if(!s||!m)return toast('موضوع و توضیح را کامل کن');
+  const T2=ld('ot',[]);T2.unshift({id:'OMX-'+Math.floor(1000+Math.random()*9000),s,m,d:$('#td').value,e:user().e,t:Date.now()});sv('ot',T2);$('#ts').value=$('#tm').value='';award('ticket');renderT()}
+
+/* games */
+let X,xd;const W=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+const win=b=>{for(const w of W)if(b[w[0]]&&b[w[0]]==b[w[1]]&&b[w[1]]==b[w[2]])return b[w[0]];return b.every(Boolean)?'-':null};
+function xoReset(){X=Array(9).fill('');xd=0;$('#xs').textContent='نوبت شماست';xoDraw()}
+function xoDraw(){$('#xo').innerHTML=X.map((v,i)=>`<button onclick="xoP(${i})" style="color:${v=='X'?'#4da3ff':'#ff9a4d'}">${v}</button>`).join('')}
+function xoEnd(){const w=win(X);if(w){xd=1;$('#xs').textContent=w=='X'?'🎉 بردی!':w=='O'?'Omix برد!':'مساوی شد';if(w=='X')award('win')}xoDraw();return w}
+function xoP(i){if(xd||X[i])return;X[i]='X';if(xoEnd())return;
+  const t=c=>{for(const w of W){const v=w.map(k=>X[k]);if(v.filter(z=>z==c).length==2&&v.includes(''))return w[v.indexOf('')]}};
+  let m=t('O');if(m==null)m=t('X');if(m==null&&!X[4])m=4;if(m==null){const e=X.map((v,k)=>v?-1:k).filter(k=>k>=0);m=e[Math.floor(Math.random()*e.length)]}
+  X[m]='O';xoEnd()}
+let gn,gc;function gReset(){gn=1+Math.floor(Math.random()*100);gc=0;$('#gs').textContent='من یک عدد انتخاب کردم.';$('#gi').value=''}
+function guess(){const v=+$('#gi').value;if(!v)return;gc++;$('#gs').textContent=v==gn?`🎉 درست بود! با ${fa(gc)} حدس پیدا کردی.`:v<gn?'⬆️ بالاتر برو':'⬇️ پایین‌تر بیا';if(v==gn)award('win')}
+let rs=[0,0];function rps(u){const c=Math.floor(Math.random()*3),n=['سنگ','کاغذ','قیچی'];let t='مساوی شد';
+  if(u!=c){if((u+1)%3==c){t='باختی';rs[1]++}else{t='بردی!';rs[0]++;award('win')}}
+  $('#rs').textContent=`تو: ${n[u]} · Omix: ${n[c]} ← ${t}`;$('#rsc').textContent=`امتیاز: شما ${fa(rs[0])} | Omix ${fa(rs[1])}`}
+let rst=0,rto,best=ld('ob',0);function showB(){$('#rr').textContent=best?'رکورد: '+fa(best)+' میلی‌ثانیه':'رکورد: —'}showB();
+function react(){const b=$('#rb');if(!rst){b.textContent='صبر کن…';rst=-1;rto=setTimeout(()=>{rst=Date.now();b.textContent='الان بزن! 🟢';b.style.background='rgba(18,161,80,.5)'},1000+Math.random()*2000)}
+  else if(rst==-1){clearTimeout(rto);rst=0;b.textContent='زود زدی! دوباره بزن'}
+  else{const t=Date.now()-rst;rst=0;b.style.background='';b.textContent=fa(t)+' میلی‌ثانیه — دوباره بزن';if(!best||t<best){best=t;sv('ob',t);showB()}if(t<400)award('speed')}}
+let mc,mo,mf,mn;function memReset(){const e=['🍎','🚀','🎧','🌙','⚡','🎮','🧩','🔥'];mc=[...e,...e].sort(()=>Math.random()-.5);mo=[];mf=[];mn=0;memDraw()}
+function memDraw(){$('#mm').innerHTML=mc.map((c,i)=>`<button class="btn" style="height:52px;font-size:22px;padding:0" onclick="memP(${i})">${mo.includes(i)||mf.includes(i)?c:'❔'}</button>`).join('');$('#ms').textContent=`حرکت: ${fa(mn)} · جفت‌ها: ${fa(mf.length/2)}/۸`}
+function memP(i){if(mo.includes(i)||mf.includes(i)||mo.length==2)return;mo.push(i);if(mo.length==2){mn++;if(mc[mo[0]]==mc[mo[1]]){mf.push(...mo);mo=[];if(mf.length==16)award('mem')}else setTimeout(()=>{mo=[];memDraw()},700)}memDraw()}
+xoReset();gReset();memReset();go('home');
+</script>
+</body>
+</html>
