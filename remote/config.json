@@ -1,6 +1,6 @@
 {
- "v": 1,
- "updated": "2026-12-20T20:20:23.166Z",
+ "v": 2,
+ "updated": "2026-12-20T20:21:46.933Z",
  "kill": {
   "on": false,
   "title": "",
@@ -11,12 +11,12 @@
   "interval": 2
  },
  "cards": {
-  "grx": true,
-  "cs": true,
+  "grx": false,
+  "cs": false,
   "or": false,
-  "edx": true,
-  "omo": true,
-  "omini": true
+  "edx": false,
+  "omo": false,
+  "omini": false
  },
  "news": [
   {
