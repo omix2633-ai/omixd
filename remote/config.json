@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "updated": "2026-12-20T20:20:23.166Z",
+ "kill": {
+  "on": false,
+  "title": "",
+  "text": ""
+ },
+ "grax": {
+  "images": [],
+  "interval": 2
+ },
+ "cards": {
+  "grx": true,
+  "cs": true,
+  "or": false,
+  "edx": true,
+  "omo": true,
+  "omini": true
+ },
+ "news": [
+  {
+   "id": "nmxwaihu8",
+   "title": "تستی",
+   "text": "تتیه",
+   "img": "",
+   "link": "",
+   "btn": "",
+   "from": "",
+   "to": "",
+   "pin": false
+  }
+ ],
+ "update": {
+  "v": 0,
+  "name": "",
+  "notes": [],
+  "url": "",
+  "force": false
+ },
+ "links": [],
+ "caps": {
+  "omini": 5,
+  "bot": 20,
+  "omoxI": 10,
+  "omoxM": 10,
+  "omoxV": 8
+ }
+}
