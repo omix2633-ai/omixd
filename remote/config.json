@@ -1,29 +1,34 @@
 {
- "v": 2,
- "updated": "2026-12-20T20:21:46.933Z",
+ "v": 3,
+ "updated": "2026-12-20T20:31:44.917Z",
  "kill": {
   "on": false,
   "title": "",
   "text": ""
  },
  "grax": {
-  "images": [],
+  "images": [
+   {
+    "u": "remote/img/mxwaxbpkypla.jpg",
+    "l": ""
+   }
+  ],
   "interval": 2
  },
  "cards": {
-  "grx": false,
-  "cs": false,
-  "or": false,
-  "edx": false,
-  "omo": false,
-  "omini": false
+  "grx": true,
+  "cs": true,
+  "or": true,
+  "edx": true,
+  "omo": true,
+  "omini": true
  },
  "news": [
   {
-   "id": "nmxwaihu8",
-   "title": "تستی",
-   "text": "تتیه",
-   "img": "",
+   "id": "nmxwavp01",
+   "title": "سلام ",
+   "text": "بابا این تستیه",
+   "img": "remote/img/mxwaxfuann2z.jpg",
    "link": "",
    "btn": "",
    "from": "",
