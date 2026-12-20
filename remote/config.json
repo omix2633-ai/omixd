@@ -1,15 +1,51 @@
 {
- "v": 4,
- "updated": "2026-12-20T20:34:04.663Z",
+ "v": 5,
+ "updated": "2026-12-20T20:42:04.150Z",
  "kill": {
-  "on": true,
+  "on": false,
   "title": "هک شده",
   "text": "فعلا در دسترس نیست "
  },
  "grax": {
   "images": [
    {
-    "u": "remote/img/mxwaxbpkypla.jpg",
+    "u": "remote/img/mxwb9zz1pxry.jpg",
+    "l": ""
+   },
+   {
+    "u": "remote/img/mxwba582k3kq.jpg",
+    "l": ""
+   },
+   {
+    "u": "remote/img/mxwba6osh9k2.jpg",
+    "l": ""
+   },
+   {
+    "u": "remote/img/mxwba9ho4848.jpg",
+    "l": ""
+   },
+   {
+    "u": "remote/img/mxwbacjnktw0.jpg",
+    "l": ""
+   },
+   {
+    "u": "remote/img/mxwbaf54mygp.jpg",
+    "l": ""
+   },
+   {
+    "u": "remote/img/mxwbahn5b5v3.jpg",
+    "l": ""
+   },
+   {
+    "u": "remote/img/mxwbamssop80.jpg",
+    "l": ""
+   },
+   {
+    "u": "remote/img/mxwbaoufvbg8.jpg",
+    "l": ""
+   },
+   {
+    "u": "remote/img/mxwbaqn4i9v3.jpg",
     "l": ""
    }
   ],
@@ -25,12 +61,12 @@
  },
  "news": [
   {
-   "id": "nmxwavp01",
-   "title": "سلام ",
-   "text": "بابا این تستیه",
-   "img": "remote/img/mxwaxfuann2z.jpg",
+   "id": "nmxwb470i",
+   "title": "منتظر نسخه ۲ باشید! ",
+   "text": "نسخه ۲ فوق العاده بهتر و مدرن است !",
+   "img": "",
    "link": "",
-   "btn": "",
+   "btn": "به زودی ",
    "from": "",
    "to": "",
    "pin": false
