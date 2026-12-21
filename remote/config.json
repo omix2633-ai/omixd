@@ -1,6 +1,6 @@
 {
- "v": 7,
- "updated": "2026-12-21T08:27:14.391Z",
+ "v": 8,
+ "updated": "2026-12-21T08:38:54.069Z",
  "kill": {
   "on": false,
   "title": "هک شده",
@@ -17,11 +17,11 @@
     "l": ""
    },
    {
-    "u": "remote/img/mxwba6osh9k2.jpg",
+    "u": "remote/img/mxwba9ho4848.jpg",
     "l": ""
    },
    {
-    "u": "remote/img/mxwba9ho4848.jpg",
+    "u": "remote/img/mxwba6osh9k2.jpg",
     "l": ""
    },
    {
@@ -110,7 +110,15 @@
   "text": ""
  },
  "theme": {
-  "rules": []
+  "rules": [
+   {
+    "c1": "#be123c",
+    "c2": "#7f1d1d",
+    "sec": "#7f1d1d",
+    "from": "2026-12-19",
+    "to": "2026-12-23"
+   }
+  ]
  },
  "texts": [],
  "pages": [],
@@ -150,13 +158,42 @@
     "e": "💸"
    }
   ],
-  "apps": [],
+  "apps": [
+   {
+    "id": "amxx0ngogot7",
+    "n": "پسورد ساز اومیکس ",
+    "d": "پسورد امنیتی بساز!",
+    "ld": "با چند کلیک پسورد امنیتی بساز!",
+    "ic": "remote/img/mxx0wevv7um4.jpg",
+    "shots": [
+     "remote/img/mxx0wh2w7y0w.jpg",
+     "remote/img/mxx0wikcyapq.jpg",
+     "remote/img/mxx0wjvchzgq.jpg"
+    ],
+    "cat": "cmxx0ddtfu4x",
+    "au": "omix_dev@",
+    "ver": "1.0",
+    "tags": "امنیت،پسورد",
+    "dl": [
+     {
+      "t": "مایکت",
+      "u": "https://myket.ir/app/com.htmltoapk.password"
+     }
+    ],
+    "feat": true,
+    "isNew": true,
+    "on": true,
+    "from": "",
+    "to": "2030-01-31T23:59:59",
+    "added": "2026-12-21"
+   }
+  ],
   "cols": [],
   "weekly": "",
   "banner": {
-   "img": "",
+   "img": "remote/img/mxx0wlgltue6.jpg",
    "link": "",
-   "title": ""
+   "title": "Omix Store "
   }
  }
 }
