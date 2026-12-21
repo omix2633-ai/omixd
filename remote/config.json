@@ -1,6 +1,6 @@
 {
- "v": 8,
- "updated": "2026-12-21T08:38:54.069Z",
+ "v": 9,
+ "updated": "2026-12-21T12:33:25.869Z",
  "kill": {
   "on": false,
   "title": "هک شده",
@@ -159,6 +159,34 @@
    }
   ],
   "apps": [
+   {
+    "id": "amxx94wa1uno",
+    "n": "تسبیح من ",
+    "d": "تسبیح",
+    "ld": "با یاد خدا دل آرام میگیرد...",
+    "ic": "remote/img/mxx9a2mohysh.jpg",
+    "shots": [
+     "remote/img/mxx9a4fzh333.jpg",
+     "remote/img/mxx9a5yoghiy.jpg",
+     "remote/img/mxx9a7j6rn3a.jpg"
+    ],
+    "cat": "cmxx0dnvg5nm",
+    "au": "Omix_dev@",
+    "ver": "1.0",
+    "tags": "تسبیح،عبادت",
+    "dl": [
+     {
+      "t": "مایکت",
+      "u": "https://myket.ir/app/com.htmltoapk.tasbihman"
+     }
+    ],
+    "feat": false,
+    "isNew": false,
+    "on": true,
+    "from": "",
+    "to": "2026-12-21T23:59:59",
+    "added": "2026-12-21"
+   },
    {
     "id": "amxx0ngogot7",
     "n": "پسورد ساز اومیکس ",
