@@ -1,6 +1,6 @@
 {
- "v": 10,
- "updated": "2026-12-21T20:34:33.003Z",
+ "v": 11,
+ "updated": "2026-12-24T17:07:00.707Z",
  "kill": {
   "on": false,
   "title": "هک شده",
@@ -46,6 +46,10 @@
    },
    {
     "u": "remote/img/mxwbaqn4i9v3.jpg",
+    "l": ""
+   },
+   {
+    "u": "remote/img/my1td56mzwhc.jpg",
     "l": ""
    }
   ],
@@ -220,7 +224,7 @@
   "cols": [],
   "weekly": "",
   "banner": {
-   "img": "remote/img/mxx0wlgltue6.jpg",
+   "img": "remote/img/my1tdap7x48v.jpg",
    "link": "",
    "title": "Omix Store "
   }
